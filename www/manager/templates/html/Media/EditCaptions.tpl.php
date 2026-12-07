@@ -77,20 +77,16 @@
                                                 href="<?php echo $file->getURL() ?>&amp;download=1"
                                                 rel="noopener"
                                                 target="_blank"
-                                            >
-                                                <?php
+                                            ><?php
                                                     echo UNL_MediaHub::escape($file->language)
                                                 ?>.<?php
                                                     echo $file->format
-                                                ?>
-                                            </a>,
+                                                ?></a>,
                                             <a
                                                 href="<?php echo $file->getSrtURL() ?>&amp;download=1"
                                                 rel="noopener"
                                                 target="_blank"
-                                            >
-                                                <?php echo UNL_MediaHub::escape($file->language) ?>.srt
-                                            </a>
+                                            ><?php echo UNL_MediaHub::escape($file->language) ?>.srt</a>
                                         </li>
                                     <?php endforeach; ?>
                                 </ul>

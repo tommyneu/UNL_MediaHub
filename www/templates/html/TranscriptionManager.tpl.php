@@ -64,9 +64,7 @@
                                     <?php if ($job->uid === null): ?>
                                         AUTO CAPTION
                                     <?php else: ?>
-                                        <a href="https://directory.unl.edu/people/<?php echo $job->uid; ?>" target="_blank">
-                                            <?php echo $job->uid; ?>
-                                        </a>
+                                        <a href="https://directory.unl.edu/people/<?php echo $job->uid; ?>" target="_blank"><?php echo $job->uid; ?></a>
                                     <?php endif; ?>
                                 </td>
                                 <td data-label="Status"><?php echo ucwords(strtolower($job->status)); ?></td>
